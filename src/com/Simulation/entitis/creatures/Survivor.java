@@ -14,7 +14,7 @@ public class Survivor extends Creature {
     }
 
     public static final int SPEED = 1;
-    public static int HEALTH = 100;
+    public int health = 100;
 
     private int boostedSpeed = 0;
 
@@ -27,7 +27,6 @@ public class Survivor extends Creature {
                     = bfsPathFinder.findPathToTarget(mapJungle, coordinates);
 
             if (shortestPathToTarget.isEmpty()){
-                System.out.println("nothing surv");
                 break;
             }
 
@@ -46,17 +45,17 @@ public class Survivor extends Creature {
         }
 
         if(boostedSpeed > 0){
-            boostedSpeed = 0;
+            boostedSpeed--;
         }
 
     }
 
     public boolean isDead(){
-        return HEALTH <= 0;
+        return health <= 0;
     }
 
     public void receiveDamage(int attackPower){
-        HEALTH -= attackPower;
+        health -= attackPower;
     }
 
     @Override

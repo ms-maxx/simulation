@@ -13,8 +13,8 @@ import java.util.*;
 
 public class MapJungle {
 
-    private static final int WEIGHT_SIZE = 14;
-    private static final int HEIGHT_SIZE = 14;
+    public static final int WEIGHT_SIZE = 14;
+    public static final int HEIGHT_SIZE = 14;
 
     private HashMap<Coordinates, Entity> jungleMap = new HashMap<>();
 

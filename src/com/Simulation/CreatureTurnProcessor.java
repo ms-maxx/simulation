@@ -9,8 +9,8 @@ import java.util.*;
 
 public class CreatureTurnProcessor {
 
-    private static List<Coordinates> creatureStartPositions = new ArrayList<>();
-    private static Set<Entity> creaturesThatAlreadyMoved = new HashSet<>();
+    private static final List<Coordinates> creatureStartPositions = new ArrayList<>();
+    private static final Set<Entity> creaturesThatAlreadyMoved = new HashSet<>();
 
     public static void moveAllCreatures(MapJungle mapJungle){
         creatureStartPositions.clear();

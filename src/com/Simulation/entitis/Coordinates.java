@@ -17,6 +17,14 @@ public class Coordinates {
         this.height = height;
     }
 
+    public int getWidth() {
+        return width;
+    }
+
+    public int getHeight() {
+        return height;
+    }
+
     public static Coordinates getRandomCoordinates(MapJungle mapJungle){
         while(true){
             int width = random.nextInt(14) + 1;
