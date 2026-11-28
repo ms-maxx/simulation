@@ -17,16 +17,18 @@ public class Simulation {
 
         while(mapJungle.isMapHasPray()){
 
+            System.out.println();
             System.out.println("Move: " + turnCount);
             render.renderer(mapJungle);
 
             processTurn(mapJungle);
             turnCount++;
 
-            if(turnCount > 10){
-                break;
-            }
         }
+
+        System.out.println();
+        System.out.println("Move: " + turnCount);
+        render.renderer(mapJungle);
 
     }
 

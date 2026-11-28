@@ -24,7 +24,6 @@ public class Zombie extends Creature {
                     = bfsPathFinder.findPathToTarget(mapJungle, coordinates);
 
             if (shortestPathToTarget.isEmpty()){
-                System.out.println("nothing zomb");
                 break;
             }
 
@@ -35,8 +34,9 @@ public class Zombie extends Creature {
                 attackSurvivor(targetEntity);
                 actionsPerformed++;
 
-                if(isSurvivorAlive(targetEntity)){
+                if(isSurvivorDead(targetEntity)){
                     mapJungle.moveEntity(coordinates, nextCoordinates, this);
+                    coordinates = nextCoordinates;
                 }
             } else {
                 mapJungle.moveEntity(coordinates, nextCoordinates, this);
@@ -57,7 +57,7 @@ public class Zombie extends Creature {
         }
     }
 
-    private boolean isSurvivorAlive(Entity entity){
+    private boolean isSurvivorDead(Entity entity){
         if(entity instanceof Survivor survivor){
             return survivor.isDead();
         }
